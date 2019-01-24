@@ -5,3 +5,4 @@ This project is to build a best of breed template for django, predominately usin
 Other possible sources of inspiration:
 
 - https://github.com/donaldong/mbpt-django-api
+- https://github.com/westurner/djangotestapp
